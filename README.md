@@ -29,7 +29,16 @@ O ecossistema deste projeto baseia-se na integração de três pilares - Interne
 
 ## Instalação e Execução
 
-**1. Clone o repositório:**
+1. **Clone o repositório:**
 ```bash
-git clone [https://github.com/sua-equipe/smartspin-ai.git](https://github.com/sua-equipe/smartspin-ai.git)
+git clone [https://github.com/anne22sosa/smartspin-ai.git](https://github.com/anne22sosa/smartspin-ai.git)
 cd smartspin-ai
+
+# Instale as dependências
+#   pip install -r backend/requirements.txt
+
+# Terminal 1, execute:
+#  python backend/app.py
+
+# Terminal 2, execute simultaneamente:
+# python iot_simulator/sensor_bike.py
