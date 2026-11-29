@@ -9,7 +9,7 @@ O **SmartSpin AI** é uma plataforma preditiva IoT desenvolvida para sessões de
 O ecossistema deste projeto baseia-se na integração de três pilares - Internet das Coisas (IoT), processamento escalável em nuvem e modelagem preditiva com Inteligência Artificial:
 
 *   **IoT & Borda (Simulador):** Script Python atuando como sensor virtual, gerando dados de Cadência (RPM), Potência (Watts) e Frequência Cardíaca (BPM).
-*   **Mensageria:** Protocolo MQTT (via `paho-mqtt`) para garantir a entrega contínua dos dados de telemetria sem perda de pacotes.
+*   **Sistema de mensagens:** Protocolo MQTT (via `paho-mqtt`) para garantir a entrega contínua dos dados de telemetria sem perda de pacotes.
 *   **Unsupervised Machine Learning:** Algoritmo K-Means (`scikit-learn`) para clusterizar os dados iniciais do treino e perfilar o condicionamento do usuário sem necessidade de rótulos prévios.
 *   **Deep Neural Networks:** Arquitetura LSTM (`TensorFlow/Keras`) focada em séries temporais para prever a curva de exaustão nos 5 minutos subsequentes.
 *   **Reinforce Learning:** Agente treinado (`OpenAI Gym`) que aprende a política ótima de recomendação, sugerindo o aumento ou a redução da resistência (carga) da bicicleta para manter o ciclista na zona alvo.
