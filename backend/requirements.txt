@@ -1,1 +1,6 @@
-paho-mqtt>=1.6.1
+paho-mqtt
+tensorflow
+scikit-learn
+joblib
+numpy
+pandas
